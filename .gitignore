@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+data/
+.env
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+broadcast/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

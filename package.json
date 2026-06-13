@@ -1,0 +1,46 @@
+{
+  "name": "blockchain-event-indexer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx watch src/main.ts",
+    "start": "node dist/main.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "foundry": "node --experimental-strip-types scripts/foundryBinary.ts",
+    "contract:build": "node --experimental-strip-types scripts/foundryBinary.ts forge build",
+    "contract:test": "node --experimental-strip-types scripts/foundryBinary.ts forge test",
+    "contract:fmt": "node --experimental-strip-types scripts/foundryBinary.ts forge fmt --check",
+    "demo": "tsx scripts/demo.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "fastify": "^5.8.5",
+    "viem": "^2.52.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@foundry-rs/anvil": "^1.7.1",
+    "@foundry-rs/cast": "^1.7.1",
+    "@foundry-rs/forge": "^1.7.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.9.3",
+    "@vitest/coverage-v8": "^4.1.8",
+    "eslint": "^10.4.1",
+    "prettier": "^3.8.4",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.0",
+    "vitest": "^4.1.8"
+  }
+}
